@@ -1,0 +1,136 @@
+/* based */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #d3bfde;
+    color: #333;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+/* rules */
+.rules-list {
+    display: inline-block;
+    text-align: left;
+    list-style-type: disc;
+    list-style-position: outside;
+    padding-left: 20px;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.rules-list li {
+    margin-bottom: 8px;
+}
+
+
+.instruction {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* divider */
+
+.button-divider {
+    width: 500px;
+    margin: 20px auto;
+    border: none;
+    border-top: 1px solid #d6a7a7;
+}
+
+/* buttons */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.choice-btn {
+    font-size: 1.1rem;
+    font-family: 'Georgia', serif;
+    padding: 10px 30px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+
+/* results */
+
+.results-box {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 25px 40px;
+    border: 2px solid #333;
+    background-color: #e8e8e8;
+    text-align: left;
+    max-width: 500px;
+}
+
+.result-text {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.winner-text {
+    margin-top: 10px;
+}
+
+/* counter */
+
+.win-counter {
+    margin: 20px auto;
+    font-size: 1.1rem;
+}
+
+.win-counter p {
+    margin: 5px 0;
+}
+
+/* play again */
+
+.play-again-container {
+    margin-top: 30px;
+}
+
+.play-again-btn {
+    font-size: 1.1rem;
+    font-family: 'Georgia', serif;
+    padding: 10px 30px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.play-again-btn:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* keeps results hidden */
+
+.hidden {
+    display: none !important;
+}
