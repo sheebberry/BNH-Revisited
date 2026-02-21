@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sheeba Soliamani">
+    <title>Bear, Ninja, Hunter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Bear, Ninja, Hunter</h2>
+
+    <p class="subtitle">Play against the computer!</p>
+
+    <!-- Game rules displayed as centered unordered list -->
+    <ul class="rules-list">
+        <li>The Bear Beats the Hunter.</li>
+        <li>The Hunter beats the Ninja.</li>
+        <li>And the Ninja beats the Bear.</li>
+    </ul>
+
+    <p class="instruction">Click a button below to select your choice.</p>
+
+    <!-- Horizontal rule above buttons -->
+    <hr class="button-divider">
+
+    <!-- Game choice buttons -->
+    <div class="button-container">
+        <button class="choice-btn" onclick="playGame('Bear')">Bear</button>
+        <button class="choice-btn" onclick="playGame('Ninja')">Ninja</button>
+        <button class="choice-btn" onclick="playGame('Hunter')">Hunter</button>
+    </div>
+
+    <!-- Horizontal rule below buttons -->
+    <hr class="button-divider">
+
+    <!-- Game results display (hidden initially) -->
+    <div id="gameResults" class="results-box hidden">
+        <p id="playerChoiceDisplay" class="result-text"></p>
+        <p id="computerChoiceDisplay" class="result-text"></p>
+        <p id="winnerDisplay" class="result-text winner-text"></p>
+    </div>
+
+    <!-- Win counter display (hidden initially) -->
+    <div id="winCounter" class="win-counter hidden">
+        <p id="playerWins">Your Wins: 0</p>
+        <p id="computerWins">Computer Wins: 0</p>
+    </div>
+
+    <!-- Play again button (hidden initially) -->
+    <div id="playAgainContainer" class="play-again-container hidden">
+        <button class="play-again-btn" onclick="resetGame()">Play Again?</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
